@@ -1,1 +1,6 @@
-google.com, pub-5006239593341858, DIRECT, f08c47fec0942fa0
+#Appodeal
+appodeal.com, 266011, DIRECT
+
+#BidMachine
+bidmachine.io,1,DIRECT
+bidmachine.io,466,DIRECT
